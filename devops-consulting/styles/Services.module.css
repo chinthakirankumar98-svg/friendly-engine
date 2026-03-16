@@ -1,0 +1,132 @@
+.servicesHeader {
+  padding: 120px 2rem 60px;
+  background: var(--color-navy);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.headerContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.headerContent h1 {
+  font-size: clamp(32px, 5vw, 56px);
+  color: var(--color-lightest-slate);
+  margin-bottom: 1.5rem;
+}
+
+.headerContent p {
+  font-size: 1.2rem;
+  color: var(--color-slate);
+  line-height: 1.6;
+}
+
+.detailsSection {
+  padding: 80px 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.serviceItem {
+  margin-bottom: 6rem;
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.serviceItem:last-child {
+  margin-bottom: 0;
+}
+
+.serviceText {
+  flex: 1;
+}
+
+.serviceText h2 {
+  color: var(--color-lightest-slate);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.serviceText h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 50%;
+  height: 2px;
+  background: var(--color-teal);
+}
+
+.serviceText p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--color-light-slate);
+  margin-bottom: 1.5rem;
+}
+
+.serviceText ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.serviceText li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--color-slate);
+  font-family: var(--font-outfit);
+}
+
+.serviceText li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--color-teal);
+}
+
+.ctaSection {
+  text-align: center;
+  padding: 100px 2rem;
+  background: var(--color-light-navy);
+  margin-top: 4rem;
+}
+
+.ctaSection h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.primaryBtn {
+  background: var(--color-teal);
+  color: var(--color-navy);
+  padding: 1rem 2.5rem;
+  border-radius: 4px;
+  font-weight: 700;
+  font-family: var(--font-outfit);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-block;
+  border: none;
+}
+
+.primaryBtn:hover {
+  background: transparent;
+  color: var(--color-teal);
+  border: 1px solid var(--color-teal);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .serviceItem {
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+}

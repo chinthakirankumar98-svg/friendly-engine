@@ -1,0 +1,60 @@
+.footer {
+  background: var(--color-navy);
+  color: var(--color-light-slate);
+  padding: 4rem 0 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footerBrand h3 {
+  font-family: var(--font-outfit), sans-serif;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+}
+
+.footerBrand p {
+  max-width: 300px;
+  line-height: 1.5;
+}
+
+.footerContact h4 {
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.footerContact p {
+  margin-bottom: 0.5rem;
+}
+
+.footerContact a {
+  color: var(--color-teal);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerContact a:hover {
+  text-decoration: underline;
+}
+
+.footerBottom {
+  text-align: center;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
